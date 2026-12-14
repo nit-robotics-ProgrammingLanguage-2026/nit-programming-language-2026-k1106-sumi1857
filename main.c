@@ -6,7 +6,7 @@ int main(void)
     if (scanf("%d", &input) != 1) return 0;
 
     /* TODO: sample.csv を開き、input と一致する行の d1 を %.2f で出力 (無ければ NG) */
-　　FILE *fp = fopen("sample.csv", "r");
+    FILE *fp = fopen("sample.csv", "r");
 
     if (fp == NULL)
     {
